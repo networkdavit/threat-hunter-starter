@@ -1,0 +1,11 @@
+[
+    {"type": "ip", "value": "203.0.113.17", "confidence": 0.9},
+    {"type": "ip", "value": "198.51.100.4", "confidence": 0.8},
+    {"type": "domain", "value": "signin.example", "confidence": 0.75},
+    {"type": "domain", "value": "update.example.org", "confidence": 0.7},
+    {"type": "hash", "value": "3f2a9c1e8b7d4056a1c9e2f7d3b81560", "confidence": 0.85},
+    {"type": "hash", "value": "b4e8d2f6a9c7351e0d4b8a2f6c9e1357", "confidence": 0.6},
+    {"type": "ip", "value": "192.0.2.90", "confidence": 0.5},
+    {"type": "domain", "value": "cdn.example.net", "confidence": 0.4},
+    {"type": "hash", "value": "e1d4c7b2a9f6035e8d1c4b7a2f9e6352", "confidence": 0.3}
+]

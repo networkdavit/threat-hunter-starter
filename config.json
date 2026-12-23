@@ -1,0 +1,6 @@
+{
+    "log_dir": "logs",
+    "report_dir": "reports",
+    "min_confidence": 0.7,
+    "verbose": false
+}
